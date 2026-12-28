@@ -1,0 +1,10 @@
+#!name=SideStore EMProxy (Experimental)
+#!desc=Routes only 10.7.0.1 to a locally configured EMProxy WireGuard policy. Set plugin policy to SideStore-Local. Not tested on Build 1028.
+#!version=0.1.0
+#!loon_version=3.5.4(1028)
+
+[General]
+include-tun = 10.7.0.1/32
+
+[Rule]
+IP-CIDR,10.7.0.1/32,PROXY,no-resolve
